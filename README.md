@@ -37,6 +37,15 @@ An end-to-end Power BI portfolio case study for a simulated multi-country manufa
 
 Product use represents 92.90% of Scope 3 emissions, indicating a priority area for further investigation. Source evidence issues are the largest displayed validation issue type. Issue categories may overlap and should not be interpreted as counts of unique affected records.
 
+## Interactive Dashboard Demonstration
+
+A 76-second walkthrough showcasing interactive filtering,
+carbon emissions analysis, data quality auditing and
+Scope 3 supplier intelligence.
+
+https://github.com/user-attachments/assets/e3001f16-0e82-4f5f-a58b-06b5a97a3498
+
+
 
 ## Dashboard Preview
 
