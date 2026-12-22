@@ -37,12 +37,30 @@ An end-to-end Power BI portfolio case study for a simulated multi-country manufa
 
 Product use represents 92.90% of Scope 3 emissions, indicating a priority area for further investigation. Source evidence issues are the largest displayed validation issue type. Issue categories may overlap and should not be interpreted as counts of unique affected records.
 
-## Report pages
 
-1. **Executive Overview** — KPIs, monthly trends, scope composition, country totals and top five facilities.
-2. **Data Quality & Audit Intelligence** — counts and pass rate, validation issue categories, country and monthly quality metrics, and a conditionally formatted exception register.
-3. **Carbon Emissions Analysis** — current/prior year and YoY KPIs, monthly scope breakdown, annual comparison, top eight activities and business units.
-4. **Supplier & Scope 3 Intelligence** — scope contribution, purchased materials, product use, GHG categories, top ten material suppliers, monthly trends and customer markets.
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Screenshots/01-executive-overview.png)
+
+### 2. Data Quality & Audit Intelligence
+![Data Quality](Screenshots/02-data-quality-audit.png)
+
+### 3. Carbon Emissions Analysis
+![Carbon Emissions](Screenshots/03-carbon-emissions-analysis.png)
+
+### 4. Supplier & Scope 3 Intelligence
+![Scope 3 Intelligence](Screenshots/04-supplier-scope3.png)
+
+## Semantic Model
+![Data Model](Screenshots/05-data-model.png)
+
+## Performance Validation
+![DAX Studio Performance](Screenshots/06-performance-validation.png)
+
+The tested analytical query returned 432 rows
+with a server execution time of 13 ms.
+
 
 ## Architecture
 
