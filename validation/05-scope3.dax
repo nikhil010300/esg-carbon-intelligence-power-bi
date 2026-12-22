@@ -1,0 +1,11 @@
+EVALUATE
+ROW(
+    "Total Carbon Emissions", [Total Carbon Emissions],
+    "Scope 3 Emissions", [Scope 3 Emissions],
+    "Scope 3 Contribution", [Scope 3 Contribution %],
+    "Purchased Materials", [Purchased Materials Emissions],
+    "Product Use", [Product Use Emissions],
+    "Other Scope 3 Emissions", [Scope 3 Emissions] -
+        [Purchased Materials Emissions] - [Product Use Emissions],
+    "Product Use Share", DIVIDE([Product Use Emissions], [Scope 3 Emissions])
+)

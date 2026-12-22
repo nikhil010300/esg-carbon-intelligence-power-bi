@@ -1,0 +1,7 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'fact_activity_clean'[data_quality_status],
+    "Record Count", COUNTROWS('fact_activity_clean'),
+    "Percentage", DIVIDE(COUNTROWS('fact_activity_clean'),
+        CALCULATE(COUNTROWS('fact_activity_clean'), REMOVEFILTERS('fact_activity_clean')))
+)

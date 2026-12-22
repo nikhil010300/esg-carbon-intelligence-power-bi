@@ -1,0 +1,11 @@
+EVALUATE
+ROW(
+    "Total Emissions", [Total Carbon Emissions],
+    "Scope 1", [Scope 1 Emissions],
+    "Scope 2", [Scope 2 Emissions],
+    "Scope 3", [Scope 3 Emissions],
+    "Reconciliation Difference",
+        ROUND([Total Carbon Emissions] -
+            ([Scope 1 Emissions] + [Scope 2 Emissions] + [Scope 3 Emissions]), 2),
+    "Scope 3 Contribution", [Scope 3 Contribution %]
+)

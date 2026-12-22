@@ -1,0 +1,8 @@
+EVALUATE
+ROW(
+    "Total Audit Rows", COUNTROWS('audit_duplicate_records'),
+    "Unique Record IDs", DISTINCTCOUNT('audit_duplicate_records'[source_record_id]),
+    "Excess Duplicate Rows", COUNTROWS('audit_duplicate_records') -
+        DISTINCTCOUNT('audit_duplicate_records'[source_record_id]),
+    "Dashboard Duplicate Measure", [Duplicate Records Removed]
+)

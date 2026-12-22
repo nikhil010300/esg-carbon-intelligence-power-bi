@@ -1,0 +1,13 @@
+EVALUATE
+SELECTCOLUMNS(
+    FILTER(INFO.VIEW.RELATIONSHIPS(),
+        [FromTable] IN {"fact_activity_clean", "audit_duplicate_records"}),
+    "Fact Table", [FromTable],
+    "Fact Column", [FromColumn],
+    "Dimension Table", [ToTable],
+    "Dimension Column", [ToColumn],
+    "From Cardinality", [FromCardinality],
+    "To Cardinality", [ToCardinality],
+    "Active", [IsActive],
+    "Filter Direction", [CrossFilteringBehavior]
+)

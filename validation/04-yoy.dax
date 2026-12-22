@@ -1,0 +1,10 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'dim_date'[year],
+    "Total Emissions", [Total Carbon Emissions],
+    "Current Year", [Current Year Emissions],
+    "Previous Year", [Previous Year Emissions],
+    "YoY Change", [YoY Emissions Change],
+    "YoY Change %", [YoY Emissions Change %]
+)
+ORDER BY 'dim_date'[year] ASC
